@@ -1,0 +1,352 @@
+﻿nrhp_reference,name,state,county,source_latitude,source_longitude,corrected_latitude,corrected_longitude,shift_miles,check_source_type,check_source_url
+100001230,George C. Craig House,Arizona,Pima County,32.29773,-112.94311,32.298081,-110.942642,116.83,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5005+N+CALLE+LA+VELA%2C+TUCSON%2C+AZ&benchmark=Public_AR_Current&format=json
+100002476,George W. Ferguson House,Arizona,Pima County,32.29773,-112.94311,32.324143,-110.979262,114.69,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6441+N+TREASURE+DR%2C+TUCSON%2C+AZ&benchmark=Public_AR_Current&format=json
+82000473,Warren First Congregational Church-Federated Church,Massachusetts,Worcester County,41.52491,-70.66904,42.213555,-72.191652,91.66,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=25+WINTHROP+TER%2C+WARREN%2C+MA&benchmark=Public_AR_Current&format=json
+04000906,Palmer Fire School,North Carolina,Mecklenburg County,35.43765,-82.22891,35.205833,-80.810278,81.56,Wikidata,https://www.wikidata.org/wiki/Q19817701
+97000817,"Chicago, Burlington, and Quincy Railroad Depot",Illinois,Ogle County,41.88340,-87.82191,42.001597,-89.332972,78.09,Wikidata,https://www.wikidata.org/wiki/Q5095407
+73002294,"Grand Rapids, Grand Haven and Muskegon Railway Depot",Michigan,Ottawa County,42.04504,-85.93557,43.063972,-85.937,70.4,Wikidata,https://www.wikidata.org/wiki/Q5594982
+06000391,Nora E. Larabee Memorial Library,Kansas,Stafford County,37.95967,-99.88272,37.962417,-98.601628,69.79,Wikidata,https://www.wikidata.org/wiki/Q69781006
+71000579,Bracebridge Hall,North Carolina,Edgecombe County,34.76072,-77.54358,35.7611,-77.5433,69.12,Wikidata,https://www.wikidata.org/wiki/Q18711535
+100008437,Wagnalls Memorial,Ohio,Fairfield County,38.80219,-82.80544,39.801326,-82.804961,69.03,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=150+E+COLUMBUS+ST%2C+LITHOPOLIS%2C+OH&benchmark=Public_AR_Current&format=json
+13000738,Tanglewood,Mississippi,Hinds County,31.34102,-90.33094,32.33934,-90.33094,68.98,Wikidata,https://www.wikidata.org/wiki/Q132726697
+66000308,City of Rocks,Idaho,Cassia County,43.07401,-113.71669,42.076,-113.702,68.96,Wikidata,https://www.wikidata.org/wiki/Q5123897
+00000682,Nathan C. Ricker House,Illinois,Champaign County,40.08963,-89.51879,40.110833,-88.215833,68.88,Wikidata,https://www.wikidata.org/wiki/Q20710432
+71000620,Union County Courthouse,North Carolina,Union County,35.34536,-79.41681,34.983056,-80.55,68.73,Wikidata,https://www.wikidata.org/wiki/Q20679852
+74000339,Harmony Borax Works,California,Inyo County,35.48835,-116.87366,36.48,-116.873472,68.52,Wikidata,https://www.wikidata.org/wiki/Q129335
+82004180,Thomas N. Taylor House,Utah,Utah County,40.22377,-112.95954,40.238346,-111.667373,68.17,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=342+N+500+W%2C+PROVO%2C+UT&benchmark=Public_AR_Current&format=json
+14000082,Linden Community and Recreation Center,Ohio,Montgomery County,40.01787,-82.97418,39.752568,-84.207119,67.89,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=334+NORWOOD+AVE%2C+DAYTON%2C+OH&benchmark=Public_AR_Current&format=json
+100000929,S.A. Wilson Elementary School,Colorado,El Paso County,39.72938,-104.86263,38.766389,-104.739722,66.86,Wikidata,https://www.wikidata.org/wiki/Q58768696
+82002336,Baily House,Delaware,New Castle County,38.78400,-75.31492,39.6842,-75.7592,66.59,Wikidata,https://www.wikidata.org/wiki/Q4848495
+14000113,Des Moines Fire Department Headquarters-Fire Station No. 1 and Shop Building,Iowa,Polk County,41.58557,-92.37205,41.583861,-93.628222,64.92,Wikidata,https://www.wikidata.org/wiki/Q46996806
+09001105,Hope Valley Historic District,North Carolina,Durham County,35.96690,-80.05870,35.951,-78.9345,62.88,Wikidata,https://www.wikidata.org/wiki/Q5899564
+01000818,Beth Eden Chapel,Maine,Hancock County,45.14407,-68.52478,44.234722,-68.532778,62.83,Wikidata,https://www.wikidata.org/wiki/Q4897487
+97000954,St. Paul AME Church,Ohio,Champaign County,40.12817,-82.56519,40.106944,-83.748889,62.56,Wikidata,https://www.wikidata.org/wiki/Q7591017
+84000267,Zion Stone Church,Pennsylvania,Northumberland County,39.90310,-76.71854,40.807222,-76.718611,62.47,Wikidata,https://www.wikidata.org/wiki/Q8072559
+83003640,Houma Historic District,Louisiana,Terrebonne Parish,30.49801,-90.70097,29.594722,-90.721944,62.42,Wikidata,https://www.wikidata.org/wiki/Q49503388
+01000409,Topeka Cemetery-Mausoleum Row,Kansas,Shawnee County,38.14137,-95.62207,39.044195,-95.655561,62.41,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1601+SE+10TH+AVE%2C+TOPEKA%2C+KS&benchmark=Public_AR_Current&format=json
+91001151,Paseo YMCA,Missouri,Jackson County,38.18839,-94.54453,39.091111,-94.563056,62.38,Wikidata,https://www.wikidata.org/wiki/Q7141910
+11000002,Woman's Club of Ocoee,Florida,Orange County,27.66712,-81.53799,28.5697,-81.5425,62.36,Wikidata,https://www.wikidata.org/wiki/Q16969370
+04000457,Boys' Club Building,Michigan,Calhoun County,43.22885,-85.15631,42.326703,-85.182865,62.35,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=115+WEST+ST%2C+BATTLE+CREEK%2C+MI&benchmark=Public_AR_Current&format=json
+91000890,Blanco Historic District,Texas,Blanco County,29.19515,-98.42679,30.097587,-98.421529,62.35,Wikidata,https://www.wikidata.org/wiki/Q109999574
+97000055,Bloomington West Side Historic District (Additional Documentation),Indiana,Monroe County,40.07090,-86.53447,39.168611,-86.54,62.34,Wikidata,https://www.wikidata.org/wiki/Q24256692
+87002484,Wofford Lookout Complex,New Mexico,Otero County,32.09462,-105.70378,32.996654,-105.710899,62.33,Wikidata,https://www.wikidata.org/wiki/Q22060906
+98001573,North Durham County Prison Camp (Former),North Carolina,Durham County,35.13038,-78.93337,36.032285,-78.910828,62.33,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2410+BROAD+ST%2C+DURHAM%2C+NC&benchmark=Public_AR_Current&format=json
+08000502,Gretna School,Florida,Gadsden County,29.71484,-84.67941,30.616667,-84.658056,62.32,Wikidata,https://www.wikidata.org/wiki/Q5607773
+85001174,Danville West Market Street Historic District,Pennsylvania,Montour County,40.06111,-76.60118,40.9628,-76.6247,62.31,Wikidata,https://www.wikidata.org/wiki/Q5221395
+84000641,Coyote Range,Arizona,Coconino County,36.13262,-111.66293,35.23113,-111.65594,62.29,Wikidata,https://www.wikidata.org/wiki/Q132802594
+01001291,Old Pell City Historic District,Alabama,St. Clair County,32.68672,-86.29322,33.588056,-86.286111,62.28,Wikidata,https://www.wikidata.org/wiki/Q124044568
+79002692,Samuel Henry Davis House,Ohio,Franklin County,39.18329,-83.09891,40.084336,-83.127162,62.28,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5083+RINGS+RD%2C+DUBLIN%2C+OH&benchmark=Public_AR_Current&format=json
+78002803,John Harriman House,West Virginia,Kanawha County,37.31536,-81.43567,38.216638,-81.440444,62.27,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2233+3RD+AVE%2C+EAST+BANK%2C+WV&benchmark=Public_AR_Current&format=json
+05001029,Kenneth McKinnon House,North Carolina,Robeson County,35.70399,-78.92727,34.8031,-78.9503,62.26,Wikidata,https://www.wikidata.org/wiki/Q19987055
+97000106,Jenkins-Mead House,New Jersey,Morris County,39.88859,-74.47703,40.7896,-74.46996,62.26,Wikidata,https://www.wikidata.org/wiki/Q137008466
+96000499,Little Rock Confederate Memorial,Arkansas,Pulaski County,33.82409,-92.26404,34.725,-92.2575,62.25,Wikipedia,https://en.wikipedia.org/wiki/Little_Rock_National_Cemetery
+05000228,Pelham Parkway Station (Dual System IRT),New York,Bronx County,41.75791,-73.85203,40.85719,-73.86762,62.24,Wikipedia,https://en.wikipedia.org/wiki/Pelham_Parkway_station_(IRT_White_Plains_Road_Line)
+13000606,Eads Community Church,Colorado,Kiowa County,39.38260,-102.75259,38.4821,-102.7807,62.24,Wikidata,https://www.wikidata.org/wiki/Q15215797
+88001711,Michael Cahill House,Ohio,Ashtabula County,41.00002,-80.80314,41.90083,-80.80048,62.24,Wikidata,https://www.wikidata.org/wiki/Q137597606
+78003181,Chicago Board of Trade Building,Illinois,Cook County,40.97722,-87.62353,41.87778,-87.63222,62.23,Wikipedia,https://en.wikipedia.org/wiki/Chicago_Board_of_Trade_Building
+75001376,Sunbury Tavern,Ohio,Delaware County,41.14240,-82.88517,40.24205,-82.86007,62.22,Wikidata,https://www.wikidata.org/wiki/Q137763561
+98000233,Beech Street School,New Jersey,Bergen County,40.07910,-74.12559,40.9796,-74.1148,62.22,Wikidata,https://www.wikidata.org/wiki/Q4879603
+00000902,Virginia Corey Goodridge House,Kentucky,Boone County,38.10125,-84.65575,39.00136,-84.62658,62.21,Wikidata,https://www.wikidata.org/wiki/Q135067931
+91001674,"Delaware, Lackawanna & Western Railroad Station",New York,Steuben County,43.06234,-77.12153,42.16231,-77.09103,62.21,Wikidata,https://www.wikidata.org/wiki/Q5253203
+98001373,Stoddartsville Historic District,Pennsylvania,Luzerne County,40.22937,-75.62152,41.129722,-75.628333,62.21,Wikidata,https://www.wikidata.org/wiki/Q7618313
+09000602,Winston-Salem Tobacco Historic District,North Carolina,Forsyth County,35.20039,-80.24823,36.100556,-80.24,62.2,Wikidata,https://www.wikidata.org/wiki/Q21016358
+99001728,Masters Road-Belle River Bridge,Michigan,St. Clair County,43.83998,-82.85796,42.94,-82.830556,62.2,Wikidata,https://www.wikidata.org/wiki/Q48741125
+89002127,Hartley Building,Minnesota,St. Louis County,47.69402,-92.07249,46.794166,-92.088873,62.18,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=740+E+SUPERIOR+ST%2C+DULUTH%2C+MN&benchmark=Public_AR_Current&format=json
+07000712,Canyon Creek Shelter,Washington,Clallam County,47.05222,-123.80589,47.951753,-123.819919,62.16,Wikidata,https://www.wikidata.org/wiki/Q5034191
+75001766,Harris-Holden House,Tennessee,Lincoln County,36.13086,-86.60193,35.231389,-86.601944,62.15,Wikidata,https://www.wikidata.org/wiki/Q60763780
+00000993,Cheekwood,Tennessee,Davidson County,35.18771,-86.87586,36.086667,-86.873889,62.11,Wikidata,https://www.wikidata.org/wiki/Q2066407
+83001768,Cypress Avenue West Historic District,New York,Queens County,41.60301,-73.89873,40.704167,-73.9125,62.11,Wikidata,https://www.wikidata.org/wiki/Q5200309
+03000186,Seymour and Barbara Fogel House,Texas,Travis County,30.24929,-98.81468,30.243688,-97.774304,62.1,Wikidata,https://www.wikidata.org/wiki/Q110002309
+05000348,Wiley and Elizabeth Forbus House,North Carolina,Durham County,35.96773,-80.06151,35.952008,-78.951704,62.08,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3307+DEVON+RD%2C+DURHAM%2C+NC&benchmark=Public_AR_Current&format=json
+80000759,Discovery Saloon,Alaska,Nome Census Area,65.39788,-165.40775,64.499444,-165.414722,62.08,Wikidata,https://www.wikidata.org/wiki/Q19461347
+09000263,Holloway Street Historic District (Boundary Increase),North Carolina,Durham County,36.01339,-80.00173,35.9953,-78.8917,62.06,Wikidata,https://www.wikidata.org/wiki/Q19462366
+10000207,Johnson Farm,North Carolina,Harnett County,34.59027,-78.87655,35.4881,-78.8525,62.05,Wikidata,https://www.wikidata.org/wiki/Q19462629
+82001048,Kromer House,New Mexico,Bernalillo County,35.18892,-105.54239,35.178889,-106.640833,62.03,Wikidata,https://www.wikidata.org/wiki/Q108091409
+04001391,John Wesley Mallard House,North Carolina,Duplin County,35.12178,-79.24587,35.11,-78.148611,62.02,Wikidata,https://www.wikidata.org/wiki/Q18385568
+13000148,Memorial Building,Iowa,Dubuque County,42.50032,-92.33754,42.484833,-91.120667,62.01,Wikidata,https://www.wikidata.org/wiki/Q28125887
+08001363,Harrington-Dewar House,North Carolina,Harnett County,35.57018,-80.01343,35.5536,-78.9106,62.0,Wikidata,https://www.wikidata.org/wiki/Q19462200
+88001404,Poteau School Gymnasium-Auditorium,Oklahoma,Le Flore County,35.03210,-95.71319,35.051918,-94.617576,61.99,Wikidata,https://www.wikidata.org/wiki/Q30627044
+12001088,Wright's Automatic Machinery Company,North Carolina,Durham County,36.01118,-79.99320,35.995,-78.884444,61.98,Wikidata,https://www.wikidata.org/wiki/Q21016364
+87001380,Herschell-Spillman Noah's Ark Carousel,Oregon,Multnomah County,45.46932,-123.94136,45.472722,-122.662111,61.98,Wikidata,https://www.wikidata.org/wiki/Q5744362
+82000341,Mountain Home Baptist Church,Idaho,Elmore County,43.14051,-116.92129,43.133398,-115.692158,61.97,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=265+N+4TH+E%2C+MOUNTAIN+HOME%2C+ID&benchmark=Public_AR_Current&format=json
+03001508,Alpha Tau Omega Fraternity House,Nevada,Washoe County,39.55746,-118.65662,39.5356,-119.819,61.95,Wikidata,https://www.wikidata.org/wiki/Q14705041
+09000391,Fairview,Virginia,Amherst County,37.71247,-80.19977,37.702564,-79.070743,61.72,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2416+LOWESVILLE+RD%2C+AMHERST%2C+VA&benchmark=Public_AR_Current&format=json
+78002247,Oklahoma City University,Oklahoma,Oklahoma County,34.60258,-97.55608,35.494722,-97.541389,61.65,Wikidata,https://www.wikidata.org/wiki/Q3443498
+98001329,Ross Row Houses,Kansas,Shawnee County,38.16217,-95.64296,39.053321,-95.676064,61.6,Wikidata,https://www.wikidata.org/wiki/Q134997019
+83004341,Michael Kelliher House,Wisconsin,Waukesha County,42.98702,-89.44525,43.00686,-88.23136,61.36,Wikidata,https://www.wikidata.org/wiki/Q141502120
+05000424,Panoramic Hill,California,Alameda County,37.85728,-121.13459,37.86948,-122.248845,60.79,Wikidata,https://www.wikidata.org/wiki/Q7131522
+06000558,Hub Building,Nebraska,Garfield County,42.58521,-99.53813,41.781635,-99.135212,59.23,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=180+GRAND+AVE%2C+BURWELL%2C+NE&benchmark=Public_AR_Current&format=json
+100010614,Dolgeville Universalist Church,New York,Herkimer County,42.63413,-73.79248,43.099749,-74.774045,59.21,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=78+S+MAIN+ST%2C+DOLGEVILLE%2C+NY&benchmark=Public_AR_Current&format=json
+13001130,Fiske Theatre,Louisiana,West Carroll Parish,32.86285,-92.38779,32.861111,-91.3875,58.05,Wikidata,https://www.wikidata.org/wiki/Q28153654
+04000474,Dakota Club Library,South Dakota,Dewey County,44.97020,-102.38799,44.99867,-101.23517,56.37,Wikidata,https://www.wikidata.org/wiki/Q55608855
+76001350,Solomon and Henry Weil Houses,North Carolina,Wayne County,35.38182,-78.99920,35.382222,-78,56.29,Wikidata,https://www.wikidata.org/wiki/Q24436315
+86001582,MacLennan House,Arizona,Maricopa County,33.15889,-112.71922,33.970019,-112.736131,56.05,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=338+N+JEFFERSON+ST%2C+WICKENBURG%2C+AZ&benchmark=Public_AR_Current&format=json
+05000333,Bentivar,Virginia,Albemarle County,37.27221,-78.46143,38.083056,-78.434722,56.04,Wikidata,https://www.wikidata.org/wiki/Q14712020
+09000113,Winona Community House,Mississippi,Montgomery County,34.29416,-89.75813,33.48346,-89.73039,56.04,Wikidata,https://www.wikidata.org/wiki/Q132719127
+87001584,Elmore County Courthouse,Idaho,Elmore County,43.11352,-114.58083,43.131667,-115.690278,55.96,Wikidata,https://www.wikidata.org/wiki/Q64877556
+87002280,Ram Island Light Station,Maine,Lincoln County,43.80364,-68.47995,43.803944,-69.599361,55.82,Wikidata,https://www.wikidata.org/wiki/Q7288481
+73001338,Stagville,North Carolina,Durham County,36.11707,-79.83754,36.116933,-78.837781,55.8,Wikidata,https://www.wikidata.org/wiki/Q7596975
+74001915,Long Meadow,Tennessee,Hawkins County,36.50178,-81.85568,36.501389,-82.855556,55.53,Wikidata,https://www.wikidata.org/wiki/Q6672983
+82004787,Battery No. 1,South Carolina,Charleston County,32.71937,-80.93047,32.7144,-79.9783,55.35,Wikidata,https://www.wikidata.org/wiki/Q17515375
+13000487,Finney County Point of Rocks,Kansas,Finney County,37.90717,-101.72101,37.900833,-100.725833,54.26,Wikidata,https://www.wikidata.org/wiki/Q48814010
+100000784,Cleora Cemetery,Colorado,Chaffee County,38.50970,-106.96861,38.5092,-105.9683,54.08,Wikidata,https://www.wikidata.org/wiki/Q117685838
+93000824,Bowling Eldridge House,Virginia,Bedford County,36.69813,-79.12866,37.4728,-79.2008,53.67,Wikidata,https://www.wikidata.org/wiki/Q14712054
+82004792,Hole-in-the-Rock Trail,Utah,Garfield County,37.45284,-110.64507,37.7275,-111.531389,52.1,Wikidata,https://www.wikidata.org/wiki/Q1624427
+85000028,Dr. Samuel Warren House,Massachusetts,Middlesex County,41.63382,-70.92097,42.34982,-71.22838,51.93,Wikidata,https://www.wikidata.org/wiki/Q5304372
+73000304,Elbridge Gerry House,Massachusetts,Essex County,42.50675,-71.86425,42.506667,-70.848056,51.76,Wikidata,https://www.wikidata.org/wiki/Q5353816
+92000859,Blum House,Mississippi,Warren County,31.62690,-90.89590,32.347903,-90.87888,49.83,Wikidata,https://www.wikidata.org/wiki/Q127689361
+06000638,IRIS (Shipwreck),Wisconsin,Door County,45.40250,-87.85566,45.4008,-86.8533,48.63,Wikidata,https://www.wikidata.org/wiki/Q6070116
+02000787,Dudley's Corner School House,Maine,Somerset County,44.36619,-70.46063,44.7722,-69.6761,47.73,Wikidata,https://www.wikidata.org/wiki/Q19877990
+100004779,Landers Brothers Company Building,Ohio,Lucas County,41.00000,-83.53877,41.655931,-83.539085,45.32,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=443+10TH+ST%2C+TOLEDO%2C+OH&benchmark=Public_AR_Current&format=json
+13000651,Herman M. and Hanna Hediger House,Wisconsin,Clark County,44.56620,-91.50153,44.5533,-90.5987,44.46,Wikidata,https://www.wikidata.org/wiki/Q54874685
+74000883,L & N Steam Locomotive No. 152,Kentucky,Nelson County,38.26919,-85.71486,37.656944,-85.5925,42.82,Wikidata,https://www.wikidata.org/wiki/Q6460516
+10001025,Lansing Artillery Michigan National Guard Armory,Michigan,Ingham County,42.71633,-83.69961,42.737222,-84.525278,41.93,Wikidata,https://www.wikidata.org/wiki/Q56277833
+100012114,Isaac and Sarah Upham House,Connecticut,Windham County,41.39976,-71.90500,41.995763,-71.900638,41.18,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=51+QUINEBAUG+RD%2C+NORTH+GROSVENORDALE+%28THOMPSON%29%2C+CT&benchmark=Public_AR_Current&format=json
+14000418,Sachse Spring Snow Survey Shelter,California,Tuolumne County,37.55990,-119.48899,38.083663,-119.844688,41.07,Wikidata,https://www.wikidata.org/wiki/Q96878672
+98001620,B'nai Israel Synagogue,New York,Sullivan County,41.75264,-73.80825,41.758186,-74.60215,40.92,Wikidata,https://www.wikidata.org/wiki/Q4833619
+85000114,Casona Cesari,Puerto Rico,Yauco Municipio,18.03623,-66.25144,18.033127,-66.850914,39.39,Wikidata,https://www.wikidata.org/wiki/Q122423353
+79002015,Immaculate Conception Church,Oklahoma,Osage County,36.16929,-96.00198,36.67129,-96.33132,39.22,Wikidata,https://www.wikidata.org/wiki/Q6004387
+14000041,High and Gay Streets Historic District,Ohio,Franklin County,39.97399,-82.26327,39.96361,-83.00091,39.07,Wikidata,https://www.wikidata.org/wiki/Q96593808
+14000521,Harnett County Training School,North Carolina,Harnett County,35.29498,-77.90844,35.3111,-78.6011,39.07,Wikidata,https://www.wikidata.org/wiki/Q19462191
+93000376,Palace Theater,Hawaii,Hawaii County,19.71635,-155.68735,19.7244,-155.087,39.05,Wikidata,https://www.wikidata.org/wiki/Q7126192
+100009598,American Legion Hall,Wyoming,Park County,44.49054,-108.05417,44.75278,-108.755862,38.98,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=324+E+1ST+ST%2C+POWELL%2C+WY&benchmark=Public_AR_Current&format=json
+95001042,Church Street School,New Jersey,Essex County,40.26632,-74.28314,40.818621,-74.163148,38.68,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=65+CHURCH+ST%2C+NUTLEY%2C+NJ&benchmark=Public_AR_Current&format=json
+11000392,Hughes-Irons Motor Company,Iowa,Pottawattamie County,41.81843,-95.84527,41.262167,-95.845083,38.43,Wikidata,https://www.wikidata.org/wiki/Q28125784
+91000652,US Post Office-Port Townsend Main,Washington,Jefferson County,47.56804,-122.76435,48.1134,-122.76193,37.68,Wikidata,https://www.wikidata.org/wiki/Q7890901
+80002366,R. A. Long House,Missouri,Jackson County,38.57340,-94.53064,39.1158,-94.54241,37.48,Wikidata,https://www.wikidata.org/wiki/Q16998098
+83000846,Main Street Historic District,Michigan,Genesee County,42.52344,-83.83021,43.063056,-83.850278,37.3,Wikidata,https://www.wikidata.org/wiki/Q48743451
+93000371,Montague and McHugh Building,Washington,Whatcom County,48.21169,-122.48358,48.75147,-122.47815,37.3,Wikidata,https://www.wikidata.org/wiki/Q141197150
+83001420,Opa-locka Bank,Florida,Miami-Dade County,25.90628,-80.85013,25.905833,-80.250278,37.28,Wikidata,https://www.wikidata.org/wiki/Q7095500
+04000896,Isham Jones Good Homestead,Texas,Hays County,30.15969,-97.33686,30.170411,-97.96054,37.26,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13401+EVERGREEN+WAY%2C+AUSTIN%2C+TX&benchmark=Public_AR_Current&format=json
+04000399,Pennsylvania Railroad GG1 Streamlined Electric Locomotive #4859,Pennsylvania,Dauphin County,40.27375,-76.17185,40.2625,-76.8778,37.23,Wikidata,https://www.wikidata.org/wiki/Q7120451
+87000640,Old Peace Lutheran Church,Ohio,Franklin County,40.02892,-82.17440,40.01969,-82.87798,37.23,Wikidata,https://www.wikidata.org/wiki/Q138332924
+86003308,Mifflin School,Pennsylvania,Philadelphia County,39.96056,-75.84545,39.963579,-75.142901,37.21,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=808+N+3RD+ST%2C+PHILADELPHIA%2C+PA&benchmark=Public_AR_Current&format=json
+96001357,Sperry-Smith House,Tennessee,White County,35.91395,-84.79636,35.92414,-85.46128,37.21,Wikidata,https://www.wikidata.org/wiki/Q48817774
+10001003,Marion and Ruth Ann Dole House,Nebraska,Gage County,40.25748,-97.45356,40.24595,-96.74848,37.19,Wikidata,https://www.wikidata.org/wiki/Q136807691
+83004351,Pokrandt Blacksmith Shop,Wisconsin,Waukesha County,43.00277,-88.96973,43.01315,-88.2338,37.19,Wikidata,https://www.wikidata.org/wiki/Q141502221
+85000982,Duck Mill,Massachusetts,Worcester County,42.04570,-71.92952,42.568333,-71.780278,36.91,Wikidata,https://www.wikidata.org/wiki/Q5311462
+09000072,Little Cabin Creek Bridge,Oklahoma,Craig County,36.95689,-95.64229,36.626895,-95.120103,36.81,Wikidata,https://www.wikidata.org/wiki/Q125342274
+78001592,Cotesworth,Mississippi,Carroll County,33.56641,-89.28843,33.537028,-89.909028,35.79,Wikidata,https://www.wikidata.org/wiki/Q20709093
+08001381,Anamosa Main Street Historic District,Iowa,Jones County,41.59823,-91.29744,42.10825,-91.285444,35.24,Wikidata,https://www.wikidata.org/wiki/Q28147927
+72000802,Village Inn,New Jersey,Monmouth County,40.71232,-73.99820,40.2972,-74.3594,34.39,Wikidata,https://www.wikidata.org/wiki/Q7930660
+86001798,Samuel Farquhar House,Massachusetts,Middlesex County,41.87181,-71.17173,42.35811,-71.188033,33.61,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7+CHANNING+ST%2C+NEWTON%2C+MA&benchmark=Public_AR_Current&format=json
+09000052,Woman's Christian Temperance Union Fountain,Delaware,Sussex County,38.71648,-75.69662,38.716389,-75.076111,33.45,Wikidata,https://www.wikidata.org/wiki/Q8030621
+09001123,Valencia Court Apartments,Illinois,Winnebago County,41.79588,-89.07603,42.27927,-89.09172,33.41,Wikidata,https://www.wikidata.org/wiki/Q15694005
+74000918,Parson Barnard House,Massachusetts,Essex County,42.20565,-71.11756,42.689001,-71.11764,33.4,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=179+OSGOOD+ST%2C+NORTH+ANDOVER%2C+MA&benchmark=Public_AR_Current&format=json
+16000468,Big Creek Hydroelectric System Historic District,California,Fresno County,36.77782,-119.03745,37.22758,-119.23553,32.94,Wikidata,https://www.wikidata.org/wiki/Q4905499
+86001341,US Post Office-Newburyport Main,Massachusetts,Essex County,42.37975,-71.09357,42.81061,-70.87237,31.83,Wikidata,https://www.wikidata.org/wiki/Q7891165
+08001002,Gillette Post Office,Wyoming,Campbell County,44.46073,-104.90751,44.29203,-105.50366,31.66,Wikidata,https://www.wikidata.org/wiki/Q5562162
+91002061,ISAAC H. EVANS (schooner),Maine,Knox County,43.84835,-69.63125,44.108889,-69.108889,31.6,Wikidata,https://www.wikidata.org/wiki/Q11705677
+05001395,Benjamin Ten Broeck House,New York,Ulster County,42.42873,-73.94925,41.975833,-73.97,31.31,Wikidata,https://www.wikidata.org/wiki/Q817711
+86002522,Coleman-Cole House,Texas,Ellis County,31.93753,-96.84184,32.38895,-96.82769,31.2,Wikidata,https://www.wikidata.org/wiki/Q140166843
+01001197,William and Catherine Biggs Farm,Maryland,Carroll County,39.17766,-77.27257,39.628554,-77.288018,31.17,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8212+SIXES+BRIDGE+RD%2C+DETOUR%2C+MD&benchmark=Public_AR_Current&format=json
+79001341,Yazoo And Mississippi Valley Depot,Mississippi,Warren County,31.90178,-90.89325,32.3526,-90.88274,31.16,Wikidata,https://www.wikidata.org/wiki/Q132303212
+76000666,Diversion Dam and Deer Flat Embankments,Idaho,Ada County,43.57771,-116.71271,43.537813,-116.093412,31.13,Wikidata,https://www.wikidata.org/wiki/Q19573781
+86002480,House at 816 West Water,Texas,Ellis County,31.94080,-96.86482,32.391108,-96.854459,31.12,Wikidata,https://www.wikidata.org/wiki/Q110002010
+86002521,House at 1301 East Marvin,Texas,Ellis County,31.93770,-96.84120,32.387893,-96.831088,31.11,Wikidata,https://www.wikidata.org/wiki/Q110002007
+86002451,W. B. Forrest House,Texas,Ellis County,31.94129,-96.86142,32.391205,-96.849142,31.09,Wikidata,https://www.wikidata.org/wiki/Q110002008
+88002323,Franklin Smedley School,Pennsylvania,Philadelphia County,40.01780,-75.65984,40.01928,-75.074933,30.95,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5199+MULBERRY+ST%2C+PHILADELPHIA%2C+PA&benchmark=Public_AR_Current&format=json
+86002446,G. H. Alderman House,Texas,Ellis County,31.94321,-96.85799,32.390827,-96.841196,30.94,Wikidata,https://www.wikidata.org/wiki/Q110002000
+86002526,D. D. Eastham House,Texas,Ellis County,31.94302,-96.85715,32.390304,-96.83992,30.92,Wikidata,https://www.wikidata.org/wiki/Q110002002
+69000004,The Norlands,Maine,Androscoggin County,44.10601,-69.76772,44.4075,-70.210833,30.25,Wikidata,https://www.wikidata.org/wiki/Q7754310
+13001171,Fair Oaks,Virginia,Loudoun County,38.57859,-77.37701,38.9628,-77.6333,29.92,Wikidata,https://www.wikidata.org/wiki/Q16836142
+14000236,Carters Run Rural Historic District,Virginia,Fauquier County,38.49130,-77.51953,38.833423,-77.85789,29.87,Wikidata,https://www.wikidata.org/wiki/Q16986236
+75000631,Priestly's Hydraulic Ram,Idaho,Gooding County,42.74435,-114.25782,42.743,-114.841,29.59,Wikidata,https://www.wikidata.org/wiki/Q85794490
+100004384,Saint Joseph Seminary,Michigan,Kent County,42.55345,-85.38898,42.9275,-85.651389,29.07,Wikidata,https://www.wikidata.org/wiki/Q85799192
+100010826,Jeremiah D. and Mary Hyde House,California,Tulare County,36.70552,-119.54056,36.334276,-119.294676,29.06,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=513+N+ENCINA+ST%2C+VISALIA%2C+CA&benchmark=Public_AR_Current&format=json
+100009567,Nurses' Home,Colorado,Denver County,39.43500,-104.56140,39.730486,-104.936963,28.58,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=871+N+BELLAIRE+ST%2C+DENVER%2C+CO&benchmark=Public_AR_Current&format=json
+87000401,Claussen's Bakery,South Carolina,Richland County,33.59417,-81.01835,34.000278,-81.018056,28.06,Wikidata,https://www.wikidata.org/wiki/Q17986530
+100010906,Hammett School,Idaho,Elmore County,42.56464,-115.28107,42.945764,-115.468987,28.01,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=499+S+SCHOOL+HOUSE+RD%2C+HAMMETT%2C+ID&benchmark=Public_AR_Current&format=json
+15000495,"St. John's College-Santa Fe, New Mexico",New Mexico,Santa Fe County,35.39742,-105.54402,35.666789,-105.912226,27.84,Wikidata,https://www.wikidata.org/wiki/Q20950055
+03000356,Nevada Downtown Historic District,Iowa,Story County,42.05014,-92.91419,42.021694,-93.452306,27.68,Wikidata,https://www.wikidata.org/wiki/Q29641702
+07000025,Muskingum River Navigation Historic District,Ohio,Coshocton County,39.89719,-81.82217,40.283889,-81.8775,26.88,Wikidata,https://www.wikidata.org/wiki/Q55284713
+100010204,One Plaza Center,North Carolina,Guilford County,35.57264,-80.00183,35.957354,-80.005504,26.58,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=101+S+MAIN+ST%2C+HIGH+POINT%2C+NC&benchmark=Public_AR_Current&format=json
+84001090,I.O.O.F. Building,Idaho,Bonneville County,43.87440,-112.04772,43.492595,-112.040886,26.38,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=393+PARK+AVE%2C+IDAHO+FALLS%2C+ID&benchmark=Public_AR_Current&format=json
+100004477,Alfred and Hennie Huetter House,Utah,Salt Lake County,40.38576,-111.53097,40.649167,-111.886111,26.06,Wikidata,https://www.wikidata.org/wiki/Q85740697
+83000524,St. Cecilia School,Louisiana,Lafayette Parish,30.15212,-92.38177,30.14895,-91.96599,24.84,Wikidata,https://www.wikidata.org/wiki/Q55633770
+79002949,Robert Hall House,Texas,Guadalupe County,29.57024,-98.37885,29.567593,-97.965994,24.81,Wikidata,https://www.wikidata.org/wiki/Q14711283
+82003342,Benjamin Walworth Arnold House and Carriage House,New York,Albany County,42.66275,-74.25649,42.658333,-73.768333,24.81,Wikidata,https://www.wikidata.org/wiki/Q4889362
+11000703,John C. Calhoun State Office Building,South Carolina,Richland County,33.64095,-81.03104,33.9992,-81.0308,24.75,Wikidata,https://www.wikidata.org/wiki/Q17514391
+02001371,Old Turner Place,Virginia,Henry County,36.83368,-80.44574,36.828833,-79.99893,24.71,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7643+HENRY+RD%2C+HENRY%2C+VA&benchmark=Public_AR_Current&format=json
+84002865,Granger Cottage,New York,Ontario County,42.57298,-77.27348,42.897486,-77.285081,22.43,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=60+GRANGER+ST%2C+CANANDAIGUA%2C+NY&benchmark=Public_AR_Current&format=json
+100007403,Farrington Field and Public Schools Gymnasium,Texas,Tarrant County,32.44458,-97.21361,32.743978,-97.3614,22.4,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1501+UNIVERSITY+DR%2C+FORT+WORTH%2C+TX&benchmark=Public_AR_Current&format=json
+09000250,Mill City House,Colorado,Clear Creek County,39.76608,-105.17909,39.764645,-105.599348,22.32,Wikidata,https://www.wikidata.org/wiki/Q125468672
+92000599,Missouri-Pacific Railroad Depot-Arkadelphia,Arkansas,Clark County,34.36574,-92.81377,34.114167,-93.052222,22.08,Wikidata,https://www.wikidata.org/wiki/Q4791652
+06000948,Fox Fullerton Theatre Complex,California,Orange County,34.19347,-117.92708,33.874444,-117.923889,22.04,Wikidata,https://www.wikidata.org/wiki/Q5476998
+16000735,Middle Avenue Historic District,Illinois,Kane County,41.45176,-88.19236,41.755278,-88.323056,22.03,Wikidata,https://www.wikidata.org/wiki/Q48799755
+88002450,US Post Office-Albion,New York,Orleans County,43.02025,-78.49796,43.246,-78.194083,21.86,Wikidata,https://www.wikidata.org/wiki/Q1623924
+100010535,Kutztown Silk Mill,Pennsylvania,Berks County,40.31110,-75.46230,40.519703,-75.773788,21.82,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=40+WILLOW+ST%2C+KUTZTOWN%2C+PA&benchmark=Public_AR_Current&format=json
+100012272,Weippe Community Hall,Idaho,Clearwater County,46.22388,-115.56098,46.377022,-115.936967,20.83,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=216+E+1ST+ST%2C+WEIPPE%2C+ID&benchmark=Public_AR_Current&format=json
+100011415,Financial Center Office Building,Iowa,Polk County,41.35073,-93.37304,41.58484,-93.625467,20.8,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=207+7TH+ST%2C+DES+MOINES%2C+IA&benchmark=Public_AR_Current&format=json
+15001047,Natural Bridge Historic District,Virginia,Rockbridge County,37.38080,-79.33144,37.63,-79.5431,20.76,Wikidata,https://www.wikidata.org/wiki/Q6980446
+66000824,Fort Belknap,Texas,Young County,32.87420,-98.74219,33.150836,-98.741109,19.11,Wikidata,https://www.wikidata.org/wiki/Q5470794
+100012698,Frederick and Mary Grumme House,Iowa,Marshall County,42.02580,-92.55170,42.049206,-92.921039,19.02,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=503+W+MAIN+ST%2C+MARSHALLTOWN%2C+IA&benchmark=Public_AR_Current&format=json
+09000447,Pierre Masonic Lodge,South Dakota,Hughes County,44.64163,-100.35992,44.369706,-100.352954,18.79,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=201+W+CAPITOL+AVE%2C+PIERRE%2C+SD&benchmark=Public_AR_Current&format=json
+77000885,St. Peter's Episcopal Church,New Jersey,Middlesex County,40.23343,-74.26820,40.50372,-74.2651,18.68,Wikidata,https://www.wikidata.org/wiki/Q7591374
+89000306,Poughkeepsie Meeting House (Hooker Avenue),New York,Dutchess County,41.68892,-74.27239,41.686111,-73.911667,18.61,Wikidata,https://www.wikidata.org/wiki/Q7235490
+15001044,William Byrd Park,Virginia,Richmond County,37.32597,-77.28698,37.548226,-77.478208,18.6,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600+S+BLVD%2C+RICHMOND%2C+VA&benchmark=Public_AR_Current&format=json
+83001999,Pataskala United Methodist Church,Ohio,Licking County,39.98805,-83.02626,39.993249,-82.675227,18.59,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=458+S+MAIN+ST%2C+PATASKALA%2C+OH&benchmark=Public_AR_Current&format=json
+14000457,James Kiser House,Kentucky,Bourbon County,38.48237,-84.23552,38.214086,-84.245749,18.55,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41+E+MAIN+ST%2C+PARIS%2C+KY&benchmark=Public_AR_Current&format=json
+11000382,Girardeau House,Florida,Jefferson County,30.55201,-83.55056,30.5456,-83.8617,18.52,Wikidata,https://www.wikidata.org/wiki/Q18150798
+98000520,Sutliff Bridge,Iowa,Johnson County,41.84255,-91.03317,41.839444,-91.392222,18.48,Wikidata,https://www.wikidata.org/wiki/Q7650076
+03000722,General Stores and Mold Loft Building-Harriman Yard of the Merchant Shipbuilding Corporation,Pennsylvania,Bucks County,39.97977,-75.15000,40.102684,-74.842888,18.33,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1414+RADCLIFFE+ST%2C+BRISTOL%2C+PA&benchmark=Public_AR_Current&format=json
+100006876,Federal Building and United States Court House,Oklahoma,Oklahoma County,35.28181,-97.30859,35.472889,-97.516944,17.67,Wikidata,https://www.wikidata.org/wiki/Q48976498
+09000299,Blakeley Building,Massachusetts,Essex County,42.46304,-71.15716,42.706114,-71.165292,16.8,Wikidata,https://www.wikidata.org/wiki/Q4924577
+92001448,Hopkins Cottage,New York,Franklin County,44.31457,-73.79196,44.316151,-74.130601,16.74,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5+BIRCH+ST%2C+SARANAC+LAKE%2C+NY&benchmark=Public_AR_Current&format=json
+86001211,US Post Office-Salem Main,Massachusetts,Essex County,42.37975,-71.09357,42.5196,-70.89654,13.94,Wikidata,https://www.wikidata.org/wiki/Q7891172
+16000532,Belle Plaine,Virginia,Madison County,38.31542,-77.87767,38.316944,-78.120278,13.15,Wikidata,https://www.wikidata.org/wiki/Q46996792
+98001306,Louise Terrace Apartments,Tennessee,Hamilton County,35.05605,-85.53026,35.05289,-85.30717,12.62,Wikidata,https://www.wikidata.org/wiki/Q140040523
+66000648,Allegheny Portage Railroad National Historic Site,Pennsylvania,Blair County,40.41239,-78.63552,40.454167,-78.540278,5.78,Wikidata,https://www.wikidata.org/wiki/Q2677208
+66000218,Donner Camp,California,Nevada County,39.37116,-120.16964,39.3239,-120.2319,4.66,Other public page,https://npgallery.nps.gov/AssetDetail/NRIS/66000218
+76000271,Shirley Shaker Village,Massachusetts,Middlesex County,42.52314,-71.65419,42.571229,-71.653566,3.32,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=182+Center+Rd%2C+Shirley%2C+MA+01464&benchmark=Public_AR_Current&format=json
+02001768,Burlington and Quincy High Line Hill City to Keystone Branch,South Dakota,Pennington County,43.91920,-103.51777,43.9322,-103.573,2.89,Wikipedia,https://en.wikipedia.org/wiki/Black_Hills_Central_Railroad
+74002069,Chamizal National Memorial,Texas,El Paso County,31.75997,-106.49990,31.76778,-106.45417,2.74,Wikipedia,https://en.wikipedia.org/wiki/Chamizal_National_Memorial
+05001228,Green's Farm (Huntley),Virginia,Richmond County,37.61943,-77.52995,37.581499,-77.529716,2.62,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6510+THREE+CHOPT+RD%2C+RICHMOND%2C+VA&benchmark=Public_AR_Current&format=json
+74001893,Frawley Historic Ranch,South Dakota,Lawrence County,44.48170,-103.71807,44.4467,-103.7187,2.42,Historical Marker Database,https://www.hmdb.org/m.asp?m=208516
+83004388,Washburn A Mill Complex,Minnesota,Hennepin County,44.97889,-93.21117,44.97864,-93.25759,2.27,Other public page,https://www.nps.gov/miss/planyourvisit/millcity.htm
+80000810,Los Angeles Harbor Light Station,California,Los Angeles County,33.70639,-118.24889,33.710139879424,-118.28539525378,2.11,Other public page,https://lighthousefriends.com/light.asp?ID=99
+85002436,Sayler's Creek Battlefield,Virginia,Amelia County,37.32462,-78.24176,37.29835,-78.22903,1.95,Historical Marker Database,https://www.hmdb.org/m.asp?m=11798
+80000953,Boca Grande Lighthouse,Florida,Lee County,26.74179,-82.26329,26.7173,-82.26071,1.7,Wikipedia,https://en.wikipedia.org/wiki/Port_Boca_Grande_Light
+66000850,George Washington Birthplace National Monument,Virginia,Westmoreland County,38.19344,-76.94043,38.18556,-76.91639,1.41,Wikipedia,https://en.wikipedia.org/wiki/George_Washington_Birthplace_National_Monument
+78000412,State Sanitorium Bridge,Indiana,Parke County,39.76565,-87.16183,39.781111,-87.145,1.39,Wikipedia,https://en.wikipedia.org/wiki/Sanitorium_Covered_Bridge
+80003511,Weaver's Mill Covered Bridge,Pennsylvania,Lancaster County,40.12971,-75.97618,40.1412,-75.9978,1.39,Wikipedia,https://en.wikipedia.org/wiki/Weaver%27s_Mill_Covered_Bridge
+66000039,Manassas National Battlefield Park,Virginia,Prince William County,38.82591,-77.54053,38.8128,-77.5217,1.36,Wikipedia,https://en.wikipedia.org/wiki/Manassas_National_Battlefield_Park
+87001488,Ned Point Light,Massachusetts,Plymouth County,41.64813,-70.77069,41.65087,-70.795649,1.3,Wikipedia,https://en.wikipedia.org/wiki/Ned_Point_Light
+01000271,Franklin Delano Roosevelt Memorial,District of Columbia,District of Columbia,38.89318,-77.02361,38.88389,-77.04444,1.29,Wikipedia,https://en.wikipedia.org/wiki/Franklin_Delano_Roosevelt_Memorial
+66000642,Gettysburg National Military Park,Pennsylvania,Adams County,39.82439,-77.24180,39.81139,-77.22583,1.23,Wikipedia,https://en.wikipedia.org/wiki/Gettysburg_Museum_and_Visitor_Center
+66000826,Monticello,Virginia,Albemarle County,38.00792,-78.43166,38.01031,-78.45233,1.14,Wikipedia,https://en.wikipedia.org/wiki/Monticello
+72000689,Grand Gulf Military State Park,Mississippi,Claiborne County,32.01434,-91.04905,32.0303,-91.0533,1.13,Wikipedia,https://en.wikipedia.org/wiki/Grand_Gulf_Military_State_Park
+76001290,John D. Rockefeller Estate,New York,Westchester County,41.08989,-73.84189,41.087891,-73.862573,1.09,Historical Marker Database,https://www.hmdb.org/m.asp?m=8729
+66000908,Monocacy National Battlefield,Maryland,Frederick County,39.38516,-77.38295,39.3712,-77.3921,1.08,Other public page,https://www.nps.gov/mono/faqs.htm
+66000586,Biltmore Estate,North Carolina,Buncombe County,35.53943,-82.56962,35.54,-82.5519,1.0,Wikipedia,https://en.wikipedia.org/wiki/Biltmore_Estate
+75000155,Gettysburg Battlefield Historic District,Pennsylvania,Adams County,39.82779,-77.21582,39.82222,-77.23306,0.99,Wikipedia,https://en.wikipedia.org/wiki/Dobbin_House_Tavern
+69000243,Cedar Creek Battlefield and Belle Grove,Virginia,Frederick County,39.00793,-78.31466,39.01944,-78.30417,0.97,Wikipedia,"https://en.wikipedia.org/wiki/Belle_Grove_Plantation_(Middletown,_Virginia)"
+79000198,Enfield Shaker Historic District,New Hampshire,Grafton County,43.62233,-72.16539,43.620278,-72.146944,0.93,Wikipedia,https://en.wikipedia.org/wiki/Enfield_Shaker_Museum
+66000426,Bannack Historic District,Montana,Beaverhead County,45.15136,-112.98115,45.1606846,-112.994215,0.91,Other public page,https://fwp.mt.gov/stateparks/bannack
+76000048,Ocean Drive Historic District,Rhode Island,Newport County,41.45863,-71.33993,41.450312,-71.35295,0.89,Historical Marker Database,https://www.hmdb.org/m.asp?m=48973
+91001097,Point Sur Light Station,California,Monterey County,36.30556,-121.90048,36.309618,-121.886272,0.84,Other public page,https://www.parks.ca.gov/?page_id=565
+74001448,Old Federal Building and Post Office,Ohio,Cuyahoga County,41.51245,-81.69273,41.500556,-81.692639,0.82,Wikipedia,https://en.wikipedia.org/wiki/Howard_M._Metzenbaum_United_States_Courthouse
+80001441,Dr. G. C. Stockman House,Iowa,Cerro Gordo County,43.15088,-93.20817,43.152361,-93.192194,0.81,Wikipedia,https://en.wikipedia.org/wiki/Dr._G.C._Stockman_House
+97000803,Provine Service Station,Oklahoma,Caddo County,35.53704,-98.57400,35.53718,-98.58823,0.8,Wikipedia,https://en.wikipedia.org/wiki/Provine_Service_Station
+79000667,Miami Beach Architectural District,Florida,Miami-Dade County,25.79133,-80.13259,25.78042,-80.13057,0.76,Historical Marker Database,https://www.hmdb.org/m.asp?m=134707
+11000873,Auburn Battlefield,Virginia,Fauquier County,38.69257,-77.69736,38.702217,-77.701617,0.7,Historical Marker Database,https://www.hmdb.org/m.asp?m=2437
+87001463,Highland Light Station,Massachusetts,Barnstable County,42.04680,-70.06883,42.039523,-70.060938,0.65,Wikipedia,https://en.wikipedia.org/wiki/Highland_Light
+74001494,Ohio Stadium,Ohio,Franklin County,40.01097,-83.01998,40.001667,-83.019722,0.64,Wikipedia,https://en.wikipedia.org/wiki/Ohio_Stadium
+12000254,Grand Marais Harbor of Refuge Inner and Outer Lights,Michigan,Alger County,46.68574,-85.97215,46.67669,-85.97134,0.63,Other public page,https://lighthousefriends.com/light.asp?ID=723
+12000811,Yamashiro Historic District,California,Los Angeles County,34.10560,-118.35316,34.1058,-118.3421,0.63,Wikipedia,https://en.wikipedia.org/wiki/Yamashiro_Historic_District
+66000276,Juliette Gordon Low Historic District,Georgia,Chatham County,32.07714,-81.10325,32.07694,-81.0925,0.63,Wikipedia,https://en.wikipedia.org/wiki/Juliette_Gordon_Low_Historic_District
+66000458,Virginia City Historic District,Nevada,Storey County,39.31558,-119.64139,39.309626,-119.650007,0.62,Historical Marker Database,https://www.hmdb.org/m.asp?m=22038
+73000214,Taftsville Covered Bridge,Vermont,Windsor County,43.63980,-72.46747,43.63082,-72.46791,0.62,Wikipedia,https://en.wikipedia.org/wiki/Taftsville_Covered_Bridge
+72001011,Ohio Statehouse,Ohio,Franklin County,39.95249,-82.99864,39.96139,-82.99889,0.62,Wikipedia,https://en.wikipedia.org/wiki/Ohio_Statehouse
+06000239,Petersburg Breakthrough Battlefield,Virginia,Dinwiddie County,37.17921,-77.46946,37.1829,-77.4794,0.6,Waymarking,https://www.waymarking.com/waymarks/WM18X2N_Pamplin_Historical_Park_Petersburg_VA
+73001001,Monmouth,Mississippi,Adams County,31.56177,-91.38590,31.5533,-91.3868,0.59,Wikipedia,"https://en.wikipedia.org/wiki/Monmouth_(Natchez,_Mississippi)"
+66000475,Mesilla Plaza,New Mexico,Doña Ana County,32.27366,-106.80503,32.27431083,-106.795462,0.56,Wikipedia,https://en.wikipedia.org/wiki/Mesilla_Plaza
+70000147,La Purísima Mission,California,Santa Barbara County,34.67696,-120.42636,34.67047,-120.420617,0.55,Wikipedia,https://en.wikipedia.org/wiki/La_Pur%C3%ADsima_Mission
+78000266,Cape Hatteras Light Station,North Carolina,Dare County,35.25486,-75.52062,35.250556,-75.528806,0.55,Wikipedia,https://en.wikipedia.org/wiki/Cape_Hatteras_Lighthouse
+74000318,Shaker Village,Maine,Cumberland County,43.98632,-70.35542,43.98639,-70.366278,0.54,Wikipedia,https://en.wikipedia.org/wiki/Sabbathday_Lake_Shaker_Village
+68000037,Hancock Shaker Village,Massachusetts,Berkshire County,42.43784,-73.33724,42.430384,-73.339009,0.52,Historical Marker Database,https://www.hmdb.org/m.asp?m=118819
+79000386,Alabama Theatre,Alabama,Jefferson County,33.50864,-86.80490,33.514914,-86.809178,0.5,Wikipedia,https://en.wikipedia.org/wiki/Alabama_Theatre
+71000437,Butler Brothers Company,Minnesota,Hennepin County,44.97496,-93.26801,44.98,-93.274722,0.48,Wikipedia,https://en.wikipedia.org/wiki/Butler_Square
+09000926,North Shore Historic District,Florida,Miami-Dade County,25.86775,-80.12335,25.861111,-80.124722,0.47,Wikipedia,"https://en.wikipedia.org/wiki/North_Shore_Historic_District_(Miami_Beach,_Florida)"
+06000940,Birmingham Civil Rights Historic District,Alabama,Jefferson County,33.52262,-86.81096,33.51652,-86.81415,0.46,Waymarking,https://www.waymarking.com/waymarks/WM1YZA_Kelly_Ingram_Civil_Rights_Memorial_Park_Birmingham_Alabama
+73001333,Currituck Beach Lighthouse,North Carolina,Currituck County,36.37154,-75.82604,36.376667,-75.830833,0.44,Wikipedia,https://en.wikipedia.org/wiki/Currituck_Beach_Light
+66000809,Espada Aqueduct,Texas,Bexar County,29.32934,-98.45566,29.3329,-98.46158,0.43,Historical Marker Database,https://www.hmdb.org/m.asp?m=195502
+67000017,Eisenhower National Historic Site,Pennsylvania,Adams County,39.79953,-77.26858,39.794478,-77.263708,0.43,Historical Marker Database,https://www.hmdb.org/m.asp?m=6196
+04001145,Buckeye State Building and Loan Company Building,Ohio,Franklin County,39.95828,-82.99733,39.964115,-82.99977,0.42,Wikipedia,https://en.wikipedia.org/wiki/Buckeye_Building
+72000023,Bellevue Avenue Historic District,Rhode Island,Newport County,41.46479,-71.30397,41.4703,-71.3072,0.42,Wikipedia,https://en.wikipedia.org/wiki/Bellevue_Avenue_Historic_District
+87001484,Nauset Beach Light,Massachusetts,Barnstable County,41.85419,-69.95116,41.860139,-69.952944,0.42,Wikipedia,https://en.wikipedia.org/wiki/Nauset_Light
+87001501,Chatham Light Station,Massachusetts,Barnstable County,41.66770,-69.95682,41.671307,-69.950154,0.42,Wikipedia,https://en.wikipedia.org/wiki/Chatham_Light
+03001068,New Imperial Hotel,Oregon,Multnomah County,45.51684,-122.67242,45.521088,-122.678436,0.41,Wikipedia,https://en.wikipedia.org/wiki/Hotel_Lucia
+69000223,Poplar Forest (Additional Documentation),Virginia,Bedford County,37.34995,-79.27184,37.34826,-79.26495,0.4,Wikipedia,https://en.wikipedia.org/wiki/Poplar_Forest
+74001682,Coquille River Light,Oregon,Coos County,43.12056,-124.41780,43.123911,-124.424222,0.4,Wikipedia,https://en.wikipedia.org/wiki/Coquille_River_Light
+86003487,Keeneland-Keeneland Racetrack,Kentucky,Fayette County,38.05069,-84.60741,38.045556,-84.610556,0.39,Wikipedia,https://en.wikipedia.org/wiki/Keeneland
+66000843,Montpelier,Virginia,Orange County,38.22277,-78.16919,38.217966,-78.171118,0.35,Other public page,https://dwr.virginia.gov/vbwt/sites/james-madisons-montpelier/
+71001040,Berkeley,Virginia,Charles City County,37.31340,-77.17980,37.318473,-77.18021,0.35,Historical Marker Database,https://www.hmdb.org/m.asp?m=30225
+76002038,Antioch Missionary Baptist Church,Texas,Harris County,29.75575,-95.36518,29.75605,-95.37065,0.33,Other public page,https://historicalcommission.harriscountytx.gov/Historical-Markers/Historical-Marker-Inventory/Marker-Details/antioch-missionary-baptist-church
+99000630,Mission Santa Ines,California,Santa Barbara County,34.59472,-120.13112,34.59444,-120.13694,0.33,Wikipedia,https://en.wikipedia.org/wiki/Mission_Santa_In%C3%A9s
+09000420,Christ Church New Haven,Connecticut,New Haven County,41.31619,-72.93045,41.31164,-72.93186,0.32,Wikipedia,https://en.wikipedia.org/wiki/Christ_Church_(New_Haven)
+94001620,US Post Office and Courthouse-Pittsburgh,Pennsylvania,Allegheny County,40.44157,-79.99990,40.44277,-79.99402,0.32,Wikipedia,"https://en.wikipedia.org/wiki/Joseph_F._Weis,_Jr._U.S._Courthouse"
+08001347,Kennedy Mine Historic District,California,Amador County,38.36428,-120.77775,38.3676,-120.78148,0.31,Historical Marker Database,https://www.hmdb.org/m.asp?m=19797
+72000766,Belmont,Nevada,Nye County,38.59371,-116.87175,38.59631,-116.875923,0.29,Historical Marker Database,https://www.hmdb.org/m.asp?m=86419
+97000492,Cool Spring Battlefield,Virginia,Clarke County,39.13519,-77.87461,39.136065,-77.86965,0.27,Historical Marker Database,https://www.hmdb.org/m.asp?m=133226
+01000277,New Orleans Jazz National Historical Park,Louisiana,Orleans Parish,29.95082,-90.06530,29.9545,-90.0649,0.26,Waymarking,https://www.waymarking.com/waymarks/WMQ5D1_Jean_Lafitte_National_Historic_Park_and_Preserve_New_Orleans_LA
+08001041,Normandy Isles Historic District,Florida,Miami-Dade County,25.85800,-80.12977,25.854556,-80.131028,0.25,Wikipedia,https://en.wikipedia.org/wiki/Normandy_Isles_Historic_District
+77000537,North River Stone Schoolhouse,Iowa,Madison County,41.40199,-94.04699,41.402778,-94.042222,0.25,Wikipedia,https://en.wikipedia.org/wiki/North_River_Stone_Schoolhouse
+79000481,Guaranty Building,California,Los Angeles County,34.09826,-118.32757,34.1019,-118.3279,0.25,Wikipedia,"https://en.wikipedia.org/wiki/Guaranty_Building_(Hollywood,_California)"
+85000704,Hollywood Boulevard Commercial and Entertainment District,California,Los Angeles County,34.10177,-118.33658,34.10160833,-118.34086667,0.25,Historical Marker Database,https://www.hmdb.org/m.asp?m=170065
+76000483,Punta Gorda Light Station,California,Humboldt County,40.25045,-124.34583,40.249433,-124.35022,0.24,Wikipedia,https://en.wikipedia.org/wiki/Punta_Gorda_Light
+66000833,Mount Vernon,Virginia,Fairfax County,38.71250,-77.08949,38.710629,-77.086057,0.23,Historical Marker Database,https://www.hmdb.org/m.asp?m=15596
+71000535,Clermont,New York,Columbia County,42.08252,-73.91845,42.08102266,-73.91445969,0.23,Other public page,https://www.parks.ny.gov/historic-sites/16/details.aspx
+10000130,United States Post Office,Minnesota,Hennepin County,44.98296,-93.26463,44.97985,-93.264042,0.22,Wikipedia,"https://en.wikipedia.org/wiki/United_States_Post_Office_(Minneapolis,_Minnesota)"
+11000561,"Battle Mountain Sanitarium, National Home For Disabled Volunteer Soldiers",South Dakota,Fall River County,43.43773,-103.47487,43.436389,-103.478889,0.22,Wikipedia,https://en.wikipedia.org/wiki/Battle_Mountain_Sanitarium
+71000931,Magoffin Homestead,Texas,El Paso County,31.76205,-106.47332,31.7625,-106.477,0.22,Wikipedia,https://en.wikipedia.org/wiki/Magoffin_Homestead
+13000589,Hotel Rosslyn Annex,California,Los Angeles County,34.04854,-118.24581,34.0468,-118.2489,0.21,Wikipedia,https://en.wikipedia.org/wiki/Hotel_Rosslyn_Annex
+74001781,Fallingwater,Pennsylvania,Fayette County,39.90332,-79.46715,39.90626,-79.46783,0.21,Wikipedia,https://en.wikipedia.org/wiki/Fallingwater
+76000787,Cutler-Donahue Covered Bridge,Iowa,Madison County,41.33117,-94.00881,41.331083,-94.004778,0.21,Wikipedia,https://en.wikipedia.org/wiki/Cutler%E2%80%93Donahoe_Bridge
+91001093,San Luis Obispo Light Station,California,San Luis Obispo County,35.16191,-120.75771,35.160345,-120.760852,0.21,Wikipedia,https://en.wikipedia.org/wiki/Point_San_Luis_Lighthouse
+70000476,North Carolina State Capitol,North Carolina,Wake County,35.78320,-78.63863,35.780278,-78.639167,0.2,Wikipedia,https://en.wikipedia.org/wiki/North_Carolina_State_Capitol
+87001423,Gateway Arch,Missouri,St. Louis City,38.62613,-90.18352,38.6250965,-90.18693333,0.2,Historical Marker Database,https://www.hmdb.org/m.asp?m=190010
+87001490,Scituate Light,Massachusetts,Plymouth County,42.20197,-70.71462,42.20475,-70.715833,0.2,Wikipedia,https://en.wikipedia.org/wiki/Old_Scituate_Light
+10000547,Garnet Historic District,Montana,Granite County,46.82792,-113.33755,46.82528,-113.33889,0.19,Wikipedia,"https://en.wikipedia.org/wiki/Garnet,_Montana"
+12000069,Fenway Park,Massachusetts,Suffolk County,42.34881,-71.09651,42.346132,-71.095855,0.19,Historical Marker Database,https://www.hmdb.org/m.asp?m=56691
+66000509,Olana,New York,Columbia County,42.21538,-73.82751,42.217778,-73.829444,0.19,Wikipedia,https://en.wikipedia.org/wiki/Olana_State_Historic_Site
+72000063,Pabst Theater,Wisconsin,Milwaukee County,43.04112,-87.91444,43.0411,-87.9107,0.19,Wikipedia,https://en.wikipedia.org/wiki/Pabst_Theater
+76000173,Many Glacier Hotel Historic District,Montana,Glacier County,48.79864,-113.65471,48.796758,-113.657802,0.19,Wikipedia,https://en.wikipedia.org/wiki/Many_Glacier_Hotel
+91001098,Trinidad Head Light Station,California,Humboldt County,41.05461,-124.15040,41.051944,-124.151444,0.19,Wikipedia,https://en.wikipedia.org/wiki/Trinidad_Head_Light
+03000607,Bodie Island Light Station,North Carolina,Dare County,35.82062,-75.56316,35.818118,-75.564222,0.18,Other public page,https://www.nps.gov/caha/planyourvisit/bils.htm
+66000865,Pennsylvania Avenue National Historic Site,District of Columbia,District of Columbia,38.89532,-77.02623,38.89622222,-77.02943333,0.18,Historical Marker Database,https://www.hmdb.org/m.asp?m=211827
+70000475,North Carolina Executive Mansion,North Carolina,Wake County,35.78570,-78.63501,35.783056,-78.635278,0.18,Wikipedia,https://en.wikipedia.org/wiki/North_Carolina_Executive_Mansion
+74000263,Northfield Falls Covered Bridge,Vermont,Washington County,44.17220,-72.65469,44.1725,-72.651111,0.18,Wikipedia,https://en.wikipedia.org/wiki/Northfield_Falls_Covered_Bridge
+16000879,Charlotte Fire Station No. 4,North Carolina,Mecklenburg County,35.23130,-80.84535,35.231111,-80.848333,0.17,Wikipedia,https://en.wikipedia.org/wiki/Charlotte_Fire_Station_No._4
+73000597,Jupiter Inlet Lighthouse,Florida,Palm Beach County,26.94756,-80.07949,26.94861,-80.08204,0.17,Wikipedia,https://en.wikipedia.org/wiki/Jupiter_Inlet_Light
+73001687,Huguenot Church,South Carolina,Charleston County,32.78073,-79.92898,32.7782,-79.9291,0.17,Wikipedia,https://en.wikipedia.org/wiki/Huguenot_Church
+03000906,Hotel Congress,Arizona,Pima County,32.22419,-110.96743,32.222245,-110.966099,0.16,Wikipedia,https://en.wikipedia.org/wiki/Hotel_Congress
+11000985,"Federal Reserve Bank of San Francisco, Seattle Branch",Washington,King County,47.60769,-122.33583,47.605381,-122.335794,0.16,Wikipedia,https://en.wikipedia.org/wiki/Federal_Reserve_Bank_Building_(Seattle)
+66000683,Independence National Historical Park,Pennsylvania,Philadelphia County,39.94900,-75.14695,39.9489,-75.15,0.16,Wikipedia,https://en.wikipedia.org/wiki/Independence_Hall
+76000788,Hogback Covered Bridge,Iowa,Madison County,41.38574,-94.05032,41.386472,-94.047444,0.16,Wikipedia,https://en.wikipedia.org/wiki/Hogback_Covered_Bridge
+87002039,Long Point Light Station,Massachusetts,Barnstable County,42.03143,-70.16642,42.03313,-70.16865,0.16,Wikipedia,https://en.wikipedia.org/wiki/Long_Point_Light
+91001099,Point Bonita Light Station,California,Marin County,37.81792,-122.53032,37.815614,-122.529578,0.16,Wikipedia,https://en.wikipedia.org/wiki/Point_Bonita_Lighthouse
+91002055,Marin County Civic Center,California,Marin County,37.99968,-122.53117,37.9975,-122.530278,0.16,Wikipedia,https://en.wikipedia.org/wiki/Marin_County_Civic_Center
+02001401,Kansas City Club Building,Missouri,Jackson County,39.10090,-94.58489,39.0988,-94.5848,0.15,Wikipedia,https://en.wikipedia.org/wiki/Kansas_City_Club_Building
+05000392,Luckenbach School,Texas,Gillespie County,30.18683,-98.75485,30.18472,-98.75417,0.15,Wikipedia,"https://en.wikipedia.org/wiki/Luckenbach_School_(Gillespie_County,_Texas)"
+12000462,Route 66 Steak 'n Shake,Missouri,Greene County,37.21135,-93.27574,37.209328,-93.276449,0.15,Wikipedia,"https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Greene_County,_Missouri"
+03000907,J. C. Penney-Chicago Store,Arizona,Pima County,32.22374,-110.96934,32.2217,-110.9689,0.14,Wikipedia,https://en.wikipedia.org/wiki/J._C._Penney%E2%80%93Chicago_Store_Building
+04001217,"United States Post Office, Federal Annex",Georgia,Fulton County,33.75464,-84.39432,33.7532,-84.3961,0.14,Wikipedia,https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Federal_Building
+12000012,Tishman Building,New York,Erie County,42.88820,-78.87359,42.886202,-78.873647,0.14,Wikipedia,https://en.wikipedia.org/wiki/10_Lafayette_Square
+12001173,Peavey Plaza,Minnesota,Hennepin County,44.97424,-93.27581,44.972194,-93.275528,0.14,Wikipedia,https://en.wikipedia.org/wiki/Peavey_Plaza
+14000426,Keweenaw Waterway Lower Entrance Light,Michigan,Houghton County,46.96691,-88.43102,46.96889,-88.43111,0.14,Wikipedia,https://en.wikipedia.org/wiki/Keweenaw_Waterway_Lower_Entrance_Light
+14001002,Powell Avenue Steam Plant,Alabama,Jefferson County,33.50941,-86.80709,33.51139,-86.80694,0.14,Wikipedia,https://en.wikipedia.org/wiki/Powell_Avenue_Steam_Plant
+73000947,Whitefish Point Lighthouse,Michigan,Chippewa County,46.77111,-84.95446,46.77111,-84.9575,0.14,Wikipedia,https://en.wikipedia.org/wiki/Whitefish_Point_Light
+73001408,Cleveland Arcade,Ohio,Cuyahoga County,41.49957,-81.69307,41.50084612,-81.69097085,0.14,Historical Marker Database,https://www.hmdb.org/m.asp?m=17857
+100001268,Yuster Building,Ohio,Franklin County,39.96098,-82.99667,39.96296,-82.9966,0.14,Wikipedia,"https://en.wikipedia.org/wiki/Empire_Building_(Columbus,_Ohio)"
+08000863,USS CROAKER (submarine),New York,Erie County,42.88026,-78.88187,42.8782,-78.8817,0.14,Wikipedia,https://en.wikipedia.org/wiki/USS_Croaker
+03000909,Rialto Theatre,Arizona,Pima County,32.22365,-110.96743,32.22194,-110.96639,0.13,Wikipedia,"https://en.wikipedia.org/wiki/Rialto_Theatre_(Tucson,_Arizona)"
+03000911,Valley National Bank Building,Arizona,Pima County,32.22356,-110.97168,32.22169,-110.97104,0.13,Wikipedia,"https://en.wikipedia.org/wiki/Valley_National_Bank_Building_(Tucson,_Arizona)"
+04000252,Southern Union Gas Company Building,New Mexico,Bernalillo County,35.08517,-106.65695,35.08333,-106.65667,0.13,Wikipedia,https://en.wikipedia.org/wiki/Southern_Union_Gas_Company_Building
+05001117,Cadillac Hotel,Florida,Miami-Dade County,25.81377,-80.12257,25.81194,-80.12306,0.13,Wikipedia,https://en.wikipedia.org/wiki/Cadillac_Hotel_%26_Beach_Club
+12000466,Ayres Hall,Tennessee,Knox County,35.95936,-83.92561,35.9575,-83.92611,0.13,Wikipedia,https://en.wikipedia.org/wiki/Ayres_Hall
+15000184,United States Post Office and Court House,Ohio,Hamilton County,39.09979,-84.51055,39.10167,-84.51056,0.13,Wikipedia,https://en.wikipedia.org/wiki/Potter_Stewart_United_States_Courthouse
+73001160,Watervliet Shaker Historic District,New York,Albany County,42.74180,-73.81585,42.741322,-73.813366,0.13,Historical Marker Database,https://www.HMdb.org/m.asp?m=115695
+73001441,U.S. Post Office and Courthouse,Ohio,Franklin County,39.96031,-82.99465,39.960137,-82.997029,0.13,Wikipedia,"https://en.wikipedia.org/wiki/United_States_Post_Office_and_Courthouse_(Columbus,_Ohio)"
+77000318,Empire Mine,California,Nevada County,39.20674,-121.04405,39.206561,-121.046406,0.13,Historical Marker Database,https://www.hmdb.org/m.asp?m=239874
+03000404,New Haven County Courthouse,Connecticut,New Haven County,41.31057,-72.92370,41.30889,-72.92417,0.12,Wikipedia,https://en.wikipedia.org/wiki/New_Haven_County_Courthouse
+09000200,St. Andrews Episcopal Church,Florida,Hillsborough County,27.95115,-82.45628,27.94944,-82.45667,0.12,Wikipedia,"https://en.wikipedia.org/wiki/St._Andrew%27s_Episcopal_Church_(Tampa,_Florida)"
+10000820,Westgate Tower,Texas,Travis County,30.27592,-97.74316,30.27417,-97.74278,0.12,Wikipedia,https://en.wikipedia.org/wiki/Westgate_Tower
+12000271,Belvedere Apartments,Utah,Salt Lake County,40.77026,-111.88847,40.768525,-111.887951,0.12,Wikipedia,https://en.wikipedia.org/wiki/Belvedere_Apartments_(Salt_Lake_City)
+12000305,Copper Harbor Light Station,Michigan,Keweenaw County,47.47615,-87.86027,47.474472,-87.86025,0.12,Wikipedia,https://en.wikipedia.org/wiki/Copper_Harbor_Light
+13000065,Snyder Memorial Methodist Episcopal Church,Florida,Duval County,30.33053,-81.65893,30.32873,-81.65895,0.12,Wikipedia,https://en.wikipedia.org/wiki/Snyder_Memorial_Methodist_Episcopal_Church
+14000389,United States Post Office and Court House,Florida,Escambia County,30.41282,-87.21532,30.41444,-87.21556,0.11,Wikipedia,https://en.wikipedia.org/wiki/Winston_E._Arnow_Federal_Building
+74000100,Annunciation Greek Orthodox Church,Wisconsin,Milwaukee County,43.09759,-88.03005,43.098903,-88.028875,0.11,Wikipedia,https://en.wikipedia.org/wiki/Annunciation_Greek_Orthodox_Church
+76000784,Imes Covered Bridge,Iowa,Madison County,41.28823,-93.79915,41.28917,-93.80083,0.11,Wikipedia,https://en.wikipedia.org/wiki/Imes_Bridge
+76000792,Roseman Covered Bridge,Iowa,Madison County,41.29199,-94.15152,41.292789,-94.14975,0.11,Wikipedia,https://en.wikipedia.org/wiki/Roseman_Covered_Bridge
+88002976,Huntington Building,Florida,Miami-Dade County,25.77488,-80.19047,25.77333,-80.190443,0.11,Wikipedia,https://en.wikipedia.org/wiki/Huntington_Building
+12000927,Municipal Courts Building,Missouri,St. Louis City,38.62871,-90.20085,38.62734,-90.2007,0.1,Other public page,https://mostateparks.com/sites/mostateparks/files/Municipal%20Courts%20Bldg.pdf
+71000019,The Breakers,Rhode Island,Newport County,41.46957,-71.29667,41.46972,-71.29861,0.1,Wikipedia,https://en.wikipedia.org/wiki/The_Breakers
+73000263,Curtis Island Light,Maine,Knox County,44.20228,-69.05049,44.201366,-69.048859,0.1,Wikipedia,https://en.wikipedia.org/wiki/Curtis_Island_Light
+87001482,Race Point Light Station,Massachusetts,Barnstable County,42.06126,-70.24190,42.062333,-70.243028,0.09,Wikipedia,https://en.wikipedia.org/wiki/Race_Point_Light
+01000258,Goliad State Park Historic District,Texas,Goliad County,28.65690,-97.38593,28.656544,-97.387265,0.08,Other public page,https://tpwd.texas.gov/state-parks/goliad
+72000684,Dunleith,Mississippi,Adams County,31.54938,-91.40032,31.5495705,-91.39995272,0.03,Historical Marker Database,https://www.hmdb.org/m.asp?m=243738
+07000300,USS LCI-713 (Landing Craft),Oregon,Multnomah County,45.61556,-122.67917,45.615556,-122.679167,0.0,Wikidata,https://www.wikidata.org/wiki/Q23018405
+11000957,Wigwam Village No. 7,California,San Bernardino County,,,34.106842,-117.35089,,Census geocoder,https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2728+W+FOOTHILL+BLVD%2C+RIALTO%2C+CA&benchmark=Public_AR_Current&format=json
+13000281,Edmund Pettus Bridge,Alabama,Dallas County,,,32.40556,-87.01861,,Wikipedia,https://en.wikipedia.org/wiki/Edmund_Pettus_Bridge
+100002675,Cucamonga Service Station,California,San Bernardino County,,,34.1068278,-117.5941417,,Wikipedia,https://en.wikipedia.org/wiki/Cucamonga_Service_Station

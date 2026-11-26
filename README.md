@@ -4,6 +4,18 @@ One free CSV of records from the US National Register of Historic Places: 99,881
 
 Snapshot made 20 November 2026. The National Park Service spreadsheets it is built on run to 22 May 2026. Later listings and removals come from the National Park Service weekly lists, which run to 13 November 2026.
 
+Browse every record as a page, map and trip on the site: [historicplacesatlas.com/map](https://historicplacesatlas.com/map). Each row's `atlas_url` links to its own page.
+
+## Quick look
+
+[places_sample.csv](places_sample.csv) has 50 listed, public rows (5 each from 10 states) so you can see the shape without downloading the 27 MB file. In Python:
+
+```python
+import pandas as pd
+df = pd.read_csv("places.csv", encoding="utf-8-sig", dtype={"nrhp_reference": str})
+df[(df.state == "Maine") & (df.category.str.lower() == "building")].shape
+```
+
 ## File
 
 `places.csv` (UTF-8, comma separated, 18 columns). Columns are described in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
@@ -13,8 +25,8 @@ Snapshot made 20 November 2026. The National Park Service spreadsheets it is bui
 | Listed | 99,845 |
 | Removed from the Register (since 22 May 2026 only) | 36 |
 | Location restricted (street, town, coordinates, Wikidata ID and nomination link left blank) | 5,696 |
-| With coordinates | 92,616 |
-| Not restricted but no coordinates | 1,569 |
+| With coordinates | 92,619 |
+| Not restricted but no coordinates | 1,566 |
 | No listing date in the source | 154 |
 
 ## What is not here
@@ -28,9 +40,9 @@ Snapshot made 20 November 2026. The National Park Service spreadsheets it is bui
 
 ## Coordinates
 
-Most points come from National Park Service spatial data: a point, or the centre of the property boundary. 350 points were wrong in the source (for example a point in another county) and were replaced after checking against public sources: Wikidata (CC0), Wikipedia, the US Census Bureau geocoder, the Historical Marker Database, Waymarking, and state park, state agency and local historical society pages. We publish only the coordinate numbers, not text or maps from those sources. Those rows say `Atlas correction` in `coordinates_source`. We did not use OpenStreetMap or Google data.
+Most points come from National Park Service spatial data: a point, or the centre of the property boundary. 348 points were replaced after checking against public sources. Of those, 271 moved more than a quarter mile, 198 moved more than 5 miles and 164 moved more than 25 miles (the largest is about 117 miles, for example a point in another county). The other 77 were small refinements of under a quarter mile. Sources used: Wikidata (CC0), Wikipedia, the US Census Bureau geocoder, the Historical Marker Database, Waymarking, and state park, state agency and local historical society pages. We publish only the coordinate numbers, not text or maps from those sources. Those rows say `Atlas correction` in `coordinates_source`. [coordinate_corrections.csv](coordinate_corrections.csv) lists each one with the National Park Service point, our replacement, the distance moved and the page we checked against. Check any row yourself before relying on it. Our replacements are checked against public pages, not surveyed. We did not use OpenStreetMap or Google data.
 
-No coordinates: 381 places added from the weekly lists, 33 points that failed our checks, and the rest have no point in the National Park Service data.
+No coordinates: 356 places listed since 22 May 2026 (added from the weekly lists), 33 points that failed our checks, and the rest have no point in the National Park Service data. Three places with no National Park Service point (Wigwam Village No. 7, Edmund Pettus Bridge, Cucamonga Service Station) were given one from public pages (Wikipedia, or the Census geocoder for Wigwam Village No. 7) and also say `Atlas correction`; they are in the corrections file with no distance.
 
 ## Sources
 

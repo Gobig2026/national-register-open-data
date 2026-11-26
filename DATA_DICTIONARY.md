@@ -1,12 +1,12 @@
 # Data dictionary: places.csv
 
-One row per property. UTF-8 with a byte order mark (so Excel reads accented letters correctly), comma separated, rows end with CRLF, text fields with commas are quoted. A text cell that begins with =, +, @ or a dash followed by a letter has a leading apostrophe added so spreadsheets do not read it as a formula. Blank means no value.
+One row per National Register record. Most rows are a distinct property, but about 1,000 are boundary increases, decreases or additional documentation for another listing, and some Wikidata IDs are shared by related records. UTF-8 with a byte order mark (so Excel reads accented letters correctly), comma separated, rows end with CRLF, text fields with commas are quoted. A text cell that begins with =, +, @ or a dash followed by a letter has a leading apostrophe added so spreadsheets do not read it as a formula. Blank means no value.
 
 | Column | Meaning |
 |---|---|
 | nrhp_reference | National Park Service reference number, 8 digits (more for newer listings). Keep it as text: leading zeros matter. |
 | name | Name as listed |
-| category | building, district, site, structure or object, as in the source. Case varies between rows (for example BUILDING and building) and 427 rows have no category, so lower-case it before counting. |
+| category | building, district, site, structure or object, lower case, as in the source. 427 rows have no category. |
 | street | Address as listed. Blank where the location is restricted, including places the source marks "Address Restricted". |
 | city | Town as listed. Blank where the location is restricted. |
 | county | County as listed |
@@ -27,6 +27,6 @@ One row per property. UTF-8 with a byte order mark (so Excel reads accented lett
 - Restricted places keep their name, category, county, state and dates. Nothing that points to the location is given.
 - A row is a National Register record. 203 duplicate records are removed, but about 1,000 rows are boundary increases, decreases or additional documentation for another listing, so a place can have related rows and shared Wikidata IDs.
 - Removed places: only removals since 22 May 2026 (36). Earlier removals are not included.
-- Places added from the National Park Service weekly lists (381 since 22 May 2026) have no coordinates or Wikidata ID yet. In total 1,569 unrestricted rows have no coordinates.
+- Places added from the National Park Service weekly lists (356 unrestricted rows listed since 22 May 2026) have no coordinates or Wikidata ID yet. In total 1,566 unrestricted rows have no coordinates.
 - Coordinates are checked against the listed state and county, and a point outside either is not published unless we checked it by hand (some listed counties in the source are wrong, so a few points sit outside their listed county).
 - Nothing here is a legal or official statement of Register status.
