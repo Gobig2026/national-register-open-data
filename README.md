@@ -18,7 +18,7 @@ df[(df.state == "Maine") & (df.category.str.lower() == "building")].shape
 
 ## File
 
-`places.csv` (UTF-8, comma separated, 18 columns). Columns are described in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
+[Download places.csv](https://raw.githubusercontent.com/Gobig2026/national-register-open-data/main/places.csv) (27 MB; UTF-8, comma separated, 18 columns). Columns are described in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 
 | | Rows |
 |---|---|
@@ -40,7 +40,7 @@ df[(df.state == "Maine") & (df.category.str.lower() == "building")].shape
 
 ## Coordinates
 
-Most points come from National Park Service spatial data: a point, or the center of the property boundary. 321 points that were off the listed place were replaced after checking against public sources. Of those, 252 moved more than a quarter mile, 199 moved more than 5 miles and 165 moved more than 25 miles (the largest is about 117 miles). The other 69 were small refinements of a quarter mile or less. Sources used: Wikidata (CC0), Wikipedia, the US Census Bureau geocoder, the Historical Marker Database, Waymarking, and National Park Service, state park and state or county agency pages. We publish only the coordinate numbers, not text or maps from those sources. Those rows say `Atlas correction` in `coordinates_source`. [coordinate_corrections.csv](coordinate_corrections.csv) lists each one with the National Park Service point, our replacement, the distance moved and the page we checked against. Check any row yourself before relying on it. Our replacements are checked against public pages, not surveyed. We did not use OpenStreetMap or Google data.
+Most points come from National Park Service spatial data: a point, or the center of the property boundary. Every point that moved more than 5 miles was found by an audit that tested each mapped point against its listed state and county (US Census TIGER 2024 boundaries) and its distance from the listed town; most of the smaller moves came from later checks of individual places. 321 points that were off the listed place were replaced after checking against public sources. Of those, 252 moved more than a quarter mile, 199 moved more than 5 miles and 165 moved more than 25 miles (the largest is about 117 miles). The other 69 were small refinements of a quarter mile or less. Sources used: Wikidata (CC0), Wikipedia, the US Census Bureau geocoder, the Historical Marker Database, Waymarking, and National Park Service, state park and state or county agency pages. We publish only the coordinate numbers, not text or maps from those sources. Those rows say `Atlas correction` in `coordinates_source`. [coordinate_corrections.csv](coordinate_corrections.csv) lists each one with the National Park Service point, our replacement, the distance moved and the page we checked against. Check any row yourself before relying on it. Our replacements are checked against public pages, not surveyed. We did not use OpenStreetMap or Google data.
 
 No coordinates: 356 places listed after 22 May 2026 (added from the weekly lists), 33 points that failed our checks, and the rest have no point in the National Park Service data. Three places with no National Park Service point (Wigwam Village No. 7, Edmund Pettus Bridge, Cucamonga Service Station) were given one from public pages (Wikipedia, or the Census geocoder for Wigwam Village No. 7) and also say `Atlas correction`; they are in the corrections file with no distance.
 
