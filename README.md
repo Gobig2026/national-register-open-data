@@ -42,7 +42,7 @@ df[(df.state == "Maine") & (df.category.str.lower() == "building")].shape
 
 Most points come from National Park Service spatial data: a point, or the centre of the property boundary. 348 points were replaced after checking against public sources. Of those, 271 moved more than a quarter mile, 198 moved more than 5 miles and 164 moved more than 25 miles (the largest is about 117 miles, for example a point in another county). The other 77 were small refinements of under a quarter mile. Sources used: Wikidata (CC0), Wikipedia, the US Census Bureau geocoder, the Historical Marker Database, Waymarking, and state park, state agency and local historical society pages. We publish only the coordinate numbers, not text or maps from those sources. Those rows say `Atlas correction` in `coordinates_source`. [coordinate_corrections.csv](coordinate_corrections.csv) lists each one with the National Park Service point, our replacement, the distance moved and the page we checked against. Check any row yourself before relying on it. Our replacements are checked against public pages, not surveyed. We did not use OpenStreetMap or Google data.
 
-No coordinates: 356 places listed since 22 May 2026 (added from the weekly lists), 33 points that failed our checks, and the rest have no point in the National Park Service data. Three places with no National Park Service point (Wigwam Village No. 7, Edmund Pettus Bridge, Cucamonga Service Station) were given one from public pages (Wikipedia, or the Census geocoder for Wigwam Village No. 7) and also say `Atlas correction`; they are in the corrections file with no distance.
+No coordinates: 356 places listed after 22 May 2026 (added from the weekly lists), 33 points that failed our checks, and the rest have no point in the National Park Service data. Three places with no National Park Service point (Wigwam Village No. 7, Edmund Pettus Bridge, Cucamonga Service Station) were given one from public pages (Wikipedia, or the Census geocoder for Wigwam Village No. 7) and also say `Atlas correction`; they are in the corrections file with no distance.
 
 ## Sources
 
@@ -51,7 +51,7 @@ No coordinates: 356 places listed since 22 May 2026 (added from the weekly lists
 
 ## Licence and credit
 
-Creative Commons Attribution 4.0 International (CC BY 4.0), see [LICENSE](LICENSE). Please credit: "Data: Historic Places Atlas, CC BY 4.0. Built on National Register of Historic Places data from the National Park Service and Wikidata identifiers. Downloaded [date]." To cite the dataset, use [CITATION.cff](CITATION.cff).
+Creative Commons Attribution 4.0 International (CC BY 4.0), see [LICENSE](LICENSE). The National Register listing records come from the National Park Service, a US government source. The licence covers our compilation, corrections and checks. Please credit: "Data: Historic Places Atlas, CC BY 4.0. Built on National Register of Historic Places data from the National Park Service and Wikidata identifiers. Downloaded [date]." To cite the dataset, use [CITATION.cff](CITATION.cff).
 
 ## Accuracy and corrections
 
