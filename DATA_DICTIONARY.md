@@ -16,7 +16,7 @@ One row per National Register record. Most rows are a distinct property, but abo
 | status | `listed`, or `removed` if the National Park Service has removed it from the Register |
 | removed_date | Date of removal, YYYY-MM-DD, where known |
 | latitude, longitude | Decimal degrees, WGS 84, six decimals. Blank where the location is restricted, not available or did not pass our checks. |
-| coordinates_source | `NPS point` (a point in National Park Service spatial data), `NPS boundary centre` (centre of the property boundary), or `Atlas correction` (the source point was wrong; replaced by a checked point from a named public source) |
+| coordinates_source | `NPS point` (a point in National Park Service spatial data), `NPS boundary centre` (center of the property boundary), or `Atlas correction` (the source point was wrong or missing; replaced by a checked point from a named public source, see coordinate_corrections.csv) |
 | location_restricted | `yes` where the National Park Service restricts the location, otherwise `no` |
 | wikidata_id | Matching Wikidata item, for example Q108780739. Blank where restricted or not matched. |
 | nomination_url | Link to the digitized nomination in the National Archives catalog. Blank where restricted or not available. |
@@ -25,8 +25,8 @@ One row per National Register record. Most rows are a distinct property, but abo
 ## Notes
 
 - Restricted places keep their name, category, county, state and dates. Nothing that points to the location is given.
-- A row is a National Register record. 203 duplicate records are removed, but about 1,000 rows are boundary increases, decreases or additional documentation for another listing, so a place can have related rows and shared Wikidata IDs.
+- A row is a National Register record. 203 later or extra National Register records of places already in the file are left out, and about 1,000 rows are boundary increases, decreases or additional documentation for another listing, so a place can have related rows and shared Wikidata IDs.
 - Removed places: only removals since 22 May 2026 (36). Earlier removals are not included.
-- Places added from the National Park Service weekly lists (356 unrestricted rows listed since 22 May 2026) have no coordinates or Wikidata ID yet. In total 1,566 unrestricted rows have no coordinates.
+- Places added from the National Park Service weekly lists (356 unrestricted rows listed after 22 May 2026) have no coordinates or Wikidata ID yet. In total 1,566 unrestricted rows have no coordinates.
 - Coordinates are checked against the listed state and county, and a point outside either is not published unless we checked it by hand (some listed counties in the source are wrong, so a few points sit outside their listed county).
 - Nothing here is a legal or official statement of Register status.
